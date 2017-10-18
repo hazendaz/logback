@@ -70,7 +70,7 @@
     <junit.version>4.12.1</junit.version>
     <javax.mail.version>1.6.0</javax.mail.version>
     <janino.version>3.0.7</janino.version>
-    <groovy.version>2.4.6</groovy.version>
+    <groovy.version>2.4.12</groovy.version>
     <!-- slf4j.version property is used below, in
          logback-classic/pom.xml and in setClasspath.cmd 
     -->    
